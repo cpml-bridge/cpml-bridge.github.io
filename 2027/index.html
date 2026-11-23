@@ -53,6 +53,12 @@
   .person span{display:block; font-size:.88rem; line-height:1.4; color:var(--muted)}
   .people.chair{grid-template-columns:minmax(0,380px)}
 
+  .prior{display:grid; grid-template-columns:repeat(auto-fill,minmax(200px,1fr)); gap:12px; margin:0; padding:0; list-style:none}
+  .prior a{display:block; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px 16px; text-decoration:none; color:var(--ink)}
+  .prior a:hover{border-color:var(--accent)}
+  .prior b{display:block; color:var(--accent)}
+  .prior span{font-size:.88rem; color:var(--muted)}
+
   .tba{color:var(--muted); font-style:italic} /* not yet announced: search for "tba" */
   footer{margin-top:40px; border-top:1px solid var(--line); padding:20px 0 40px; color:var(--muted); font-size:.88rem}
   footer .wrap{display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px}
@@ -75,6 +81,7 @@
       <a href="#dates">Dates</a>
       <a href="#program">Program</a>
       <a href="#organizers">Organizers</a>
+      <a href="#prior">Prior Bridges</a>
     </nav>
   </div>
 </header>
@@ -164,6 +171,15 @@
     <div class="person"><div class="avatar">LR</div><div><b>Louis-Martin Rousseau</b><span>Polytechnique Montréal</span></div></div>
     <div class="person"><div class="avatar">SS</div><div><b>Stefan Szeider</b><span>TU Wien</span></div></div>
   </div>
+</section>
+
+<section id="prior">
+  <h2>Prior Bridges</h2>
+  <ul class="prior">
+    <li><a href="https://osullivan.ucc.ie/CPML2025/"><b>CPML 2025</b><span>AAAI-25 Bridge</span></a></li>
+    <li><a href="https://osullivan.ucc.ie/CPML2024/index.html"><b>CPML 2024</b><span>AAAI-24 Bridge</span></a></li>
+    <li><a href="https://osullivan.ucc.ie/CPML2023/index.html"><b>CPML 2023</b><span>AAAI-23 Bridge</span></a></li>
+  </ul>
 </section>
 
 </main>
