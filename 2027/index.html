@@ -53,6 +53,15 @@
   .person span{display:block; font-size:.88rem; line-height:1.4; color:var(--muted)}
   .people.chair{grid-template-columns:minmax(0,380px)}
 
+  .days{display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:12px; margin:0 0 1em}
+  .day{background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px 18px}
+  .day h3{margin:0 0 10px; font-size:1.1rem; color:var(--accent)}
+  .day ol{list-style:none; margin:0; padding:0}
+  .day li{padding:7px 0; border-top:1px solid var(--line)}
+  .day li:first-child{border-top:0}
+  .day li.brk{color:var(--muted); font-size:.92rem}
+  .day .who{display:block; font-size:.88rem; color:var(--muted)}
+
   .prior{display:grid; grid-template-columns:repeat(auto-fill,minmax(200px,1fr)); gap:12px; margin:0; padding:0; list-style:none}
   .prior a{display:block; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px 16px; text-decoration:none; color:var(--ink)}
   .prior a:hover{border-color:var(--accent)}
@@ -148,7 +157,32 @@
 
 <section id="program">
   <h2>Program</h2>
-  <p class="tba">TBA</p>
+  <p>High-level draft:</p>
+  <div class="days">
+    <div class="day">
+      <h3>Day 1</h3>
+      <ol>
+        <li><b>Survey:</b> <em>Combining Constraint Programming and Machine Learning: From Current Progress to Future Opportunities</em></li>
+        <li class="brk">Break</li>
+        <li>Invited Presentations</li>
+        <li class="brk">Lunch</li>
+        <li>Invited Presentations</li>
+        <li class="brk">Break</li>
+        <li>Posters</li>
+      </ol>
+    </div>
+    <div class="day">
+      <h3>Day 2</h3>
+      <ol>
+        <li><b>AAAI-27 Tutorial TH05:</b> <a href="https://sites.google.com/view/aaai27-llm-con"><em>LLMs for Constraint Modeling</em></a><span class="who">Tias Guns, Serdar Kadıoğlu, Dimos Tsouros</span></li>
+        <li class="brk">Lunch</li>
+        <li>Panel/Discussion</li>
+        <li class="brk">Break</li>
+        <li>Hackathon</li>
+      </ol>
+    </div>
+  </div>
+  <p class="tba">Details to follow.</p>
 </section>
 
 <section id="organizers">
